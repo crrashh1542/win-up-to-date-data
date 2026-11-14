@@ -1,0 +1,38 @@
+{
+    "build": {
+        "number": "26200.10066",
+        "branch": "25h2_ge_release_svc_prod3",
+        "compileTime": "2026-11-09 18:09",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "Release Preview",
+        "time": "2026-11-13 18:00",
+        "url": "https://learn.microsoft.com/windows-insider/release-notes/release-preview-24h2-25h2/build-26200-10066-26300-10066",
+        "announcePlace": "Microsoft Learn"
+    },
+    "nav": {
+        "previous": {
+            "category": "25H2-germanium",
+            "build": "26200.9974"
+        },
+        "next": {
+            "category": "25H2-germanium-betaflt",
+            "build": "26220.5770"
+        }
+    },
+    "belongsTo": {
+        "path": "25H2-germanium",
+        "name": "Germanium (25H2 EKB)"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "82cd61b5-a2ee-4c42-8a74-51466b84c081"
+    },
+    {
+        "arch": "ARM64",
+        "id": "59551cf9-c9f9-4ee9-965c-977653b57296"
+    }],
+    "download": []
+}
