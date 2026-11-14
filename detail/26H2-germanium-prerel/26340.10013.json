@@ -1,0 +1,38 @@
+{
+    "build": {
+        "number": "26340.10013",
+        "branch": "ge_prerelease_im_prev",
+        "compileTime": "2026-11-13 22:40",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "Experimental",
+        "time": "2026-11-16 18:00",
+        "url": "https://learn.microsoft.com/windows-insider/release-notes/experimental/preview-build-26340-10013",
+        "announcePlace": "Microsoft Learn"
+    },
+    "nav": {
+        "previous": {
+            "category": "26H2-germanium-prerel",
+            "build": "26340.9882"
+        },
+        "next": {
+            "category": "25H1-dilithium",
+            "build": "27686.1000"
+        }
+    },
+    "belongsTo": {
+        "path": "26H2-germanium-prerel",
+        "name": "Germanium (Prerelease)"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "c3e98026-e31c-4082-98e8-b5a7ef6b4cf7"
+    },
+    {
+        "arch": "ARM64",
+        "id": "88bc5ef9-0d4e-400c-9c94-a6d5484660b9"
+    }],
+    "download": []
+}
