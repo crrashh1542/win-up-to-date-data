@@ -1,0 +1,52 @@
+{
+    "build": {
+        "number": "28000.3620",
+        "branch": "br_release_svc_prod3",
+        "compileTime": "2026-11-16 00:19",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "General",
+        "time": "2026-11-19 18:00",
+        "url": "https://support.microsoft.com/servicing/os/windows-11/2026/11/kb5132265-windows-11-26h1-update",
+        "announcePlace": "Microsoft Support"
+    },
+    "nav": {
+        "previous": {
+            "category": "26H1-bromine",
+            "build": "28000.3612"
+        },
+        "next": {
+            "category": "26H1-bromine-betaflt",
+            "build": "28000.4"
+        }
+    },
+    "belongsTo": {
+        "path": "26H1-bromine",
+        "name": "Bromine"
+    },
+    "updateId": [{
+        "arch": "AMD64 (1)",
+        "id": "8a36e986-6dcb-4d9d-8567-f8e363037a03"
+    },
+    {
+        "arch": "AMD64 (2)",
+        "id": "37a125b7-8c85-4f15-a181-ab2cda7c6751"
+    },
+    {
+        "arch": "ARM64",
+        "id": "00c166b7-081a-4112-a0c9-310ae684cfd1"
+    }],
+    "download": [{
+        "name": "Windows11.0-KB5132059-x64.msu",
+        "size": "4.50 GB",
+        "link": [{
+            "url": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/26313dda-221a-4e26-859b-03c47441f9a6/public/windows11.0-kb5132265-x64_737c6e23c7abd191465694239206cb71ccb3babf.msu",
+            "source": "Microsoft 官方"
+        }],
+        "arch": "AMD64",
+        "md5": "9e82437d55e955bf1bef88af977e99f1",
+        "sha256": "88e12ad5286ed9f5a78c4266c23eefbec5b4cbe73805ebd7095f2322f3e55da0"
+    }]
+}
