@@ -57,12 +57,12 @@
             {
                 "channel": "Beta",
                 "color": "green",
-                "version": "26320.10003",
-                "branch": "ge_release_svc_betaflt_im",
+                "version": "26320.10022",
+                "branch": "ge_release_svc_betaflt_prod1",
                 "codename": "Germanium",
                 "category": "26H2-germanium-betaflt",
                 "semester": "26H2",
-                "date": "2026-11-16"
+                "date": "2026-11-20"
             },
             {
                 "channel": "发布预览",
