@@ -1,0 +1,52 @@
+{
+    "build": {
+        "number": "29706.1000",
+        "branch": "rs_prerelease",
+        "compileTime": "2026-11-04 15:40",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Server"
+    },
+    "release": {
+        "channel": "Canary",
+        "time": "2026-11-17 18:00",
+        "url": "https://techcommunity.microsoft.com/discussions/windowsserverinsiders/announcing-windows-server-vnext-preview-build-29706/4574165",
+        "announcePlace": "Microsoft Tech Community"
+    },
+    "nav": {
+        "previous": {
+            "category": "27H1-rubidium",
+            "build": "27904.1000"
+        },
+        "next": {
+            "category": "27H1-rubidium",
+            "build": "29708.1003"
+        }
+    },
+    "belongsTo": {
+        "path": "27H1-rubidium",
+        "name": "Rubidium"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "449c741c-0a9d-46b2-9e71-cd2f03ba9b27"
+    }],
+    "download": [{
+        "name": "29706.1000.261104-1540.rs_flight_SERVER_X64FRE_zh-cn.iso",
+        "size": "4.99 GB",
+        "link": [{
+            "url": "https://yun.139.com/shareweb/#/w/i/2yA8K7BBCAAds",
+            "source": "移动云盘"
+        },
+        {
+            "url": "https://fsb.api.crrashh.com/u/010000c9b1b",
+            "source": "豆包云盘"
+        },
+        {
+            "url": "https://shaog-my.sharepoint.com/:u:/g/personal/crrashh_shaog_onmicrosoft_com/IQAs0j8FnlcYQJvBRfD_Fq0OAfF9ot32KudvWHq4AtskR2w",
+            "source": "OneDrive"
+        }],
+        "arch": "AMD64",
+        "md5": "cbc2dd8606c1b99feb68a62846958df1",
+        "sha256": "6da6ad696dd8bff7550a1103424d1c20430ee2e9cf4609119ba5f05c52697d13"
+    }]
+}
