@@ -1,0 +1,38 @@
+{
+    "build": {
+        "number": "28120.3571",
+        "branch": "br_prerelease_im",
+        "compileTime": "2026-11-12 18:27",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "Experimental",
+        "time": "2026-11-20 18:00",
+        "url": "https://learn.microsoft.com/windows-insider/release-notes/experimental-26-h1/preview-build-28120-3571",
+        "announcePlace": "Microsoft Learn"
+    },
+    "nav": {
+        "previous": {
+            "category": "26H1-bromine-prerel",
+            "build": "28120.3542"
+        },
+        "next": {
+            "category": "26H2-krypton",
+            "build": "29531.1000"
+        }
+    },
+    "belongsTo": {
+        "path": "26H1-bromine-prerel",
+        "name": "Bromine (Prerelease)"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "1a797730-d7dc-41c4-963b-698d9462d592"
+    },
+    {
+        "arch": "ARM64",
+        "id": "7ecc9161-99d9-44b4-8f5d-6d6af05c88d0"
+    }],
+    "download": []
+}

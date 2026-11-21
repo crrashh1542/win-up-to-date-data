@@ -14,8 +14,8 @@
     },
     "nav": {
         "previous": {
-            "category": "25H1-dilithium",
-            "build": "27686.1000"
+            "category": "26H1-bromine-prerel",
+            "build": "28120.3571"
         },
         "next": {
             "category": "26H2-krypton",
