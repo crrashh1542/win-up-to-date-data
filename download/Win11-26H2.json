@@ -1,5 +1,31 @@
 [
     {
+        "name": "Windows 11 26H2 消费者版 (26300.9974)",
+        "links": [
+            {
+                "name": "AMD64",
+                "url": "http://dl.delivery.mp.microsoft.com/filestreamingservice/files/ddb1d801-8fc1-43d6-9e66-be226221378b/26300.9974.261109-1159.26h2_ge_release_svc_refresh_CLIENTCONSUMER_RET_x64FRE_zh-cn.esd"
+            },
+            {
+                "name": "ARM64",
+                "url": "http://dl.delivery.mp.microsoft.com/filestreamingservice/files/7d9a8a9d-da06-491a-afd2-1cdfd25d3739/26300.9974.261109-1159.26h2_ge_release_svc_refresh_CLIENTCONSUMER_RET_A64FRE_zh-cn.esd"
+            }
+        ]
+    },
+    {
+        "name": "Windows 11 26H2 商业版 (26300.9974)",
+        "links": [
+            {
+                "name": "AMD64",
+                "url": "http://dl.delivery.mp.microsoft.com/filestreamingservice/files/24284b59-7b87-47e0-907a-b7046ba2e851/26300.9974.261109-1159.26h2_ge_release_svc_refresh_CLIENTBUSINESS_VOL_x64FRE_zh-cn.esd"
+            },
+            {
+                "name": "ARM64",
+                "url": "http://dl.delivery.mp.microsoft.com/filestreamingservice/files/ac6ab367-c121-4f8d-b90b-95c05714d388/26300.9974.261109-1159.26h2_ge_release_svc_refresh_CLIENTBUSINESS_VOL_A64FRE_zh-cn.esd"
+            }
+        ]
+    },
+    {
         "name": "Windows 11 26H2 消费者版 (26300.9711)",
         "links": [
             {
