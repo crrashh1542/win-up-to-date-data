@@ -16,6 +16,10 @@
         "previous": {
             "category": "27H1-rubidium",
             "build": "29708.1003"
+        },
+        "next": {
+            "category": "27H1-rubidium",
+            "build": "29712.1013"
         }
     },
     "belongsTo": {

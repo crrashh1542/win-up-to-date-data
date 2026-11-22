@@ -1,0 +1,52 @@
+{
+    "build": {
+        "number": "29712.1013",
+        "branch": "rs_prerelease",
+        "compileTime": "2026-11-16 13:35",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "Experimental",
+        "time": "2026-11-20 18:00",
+        "url": "https://learn.microsoft.com/en-us/answers/questions/6077858/build-29712-1013-out-to-canary-future-channel",
+        "announcePlace": "Microsoft Learn"
+    },
+    "nav": {
+        "previous": {
+            "category": "27H1-rubidium",
+            "build": "29712.1000"
+        }
+    },
+    "belongsTo": {
+        "path": "27H1-rubidium",
+        "name": "Rubidium"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "096acf58-d51e-463f-8d35-75b9b452800c"
+    },
+    {
+        "arch": "ARM64",
+        "id": "d3c4c35b-05ce-4fe0-b160-8093c19f046f"
+    }],
+    "download": [{
+        "name": "Windows11.0-KB5136956-x64.msu",
+        "size": "65.57 MB",
+        "link": [{
+            "url": "https://wwa.lanzn.com/iNEDO4gw5v9i",
+            "source": "蓝奏云盘"
+        },
+        {
+            "url": "https://feishu.doubao.com/drive/file/UGZUby76YoR52oxiDPzc5qk8nqd",
+            "source": "豆包云盘"
+        },
+        {
+            "url": "https://shaog-my.sharepoint.com/:u:/g/personal/crrashh_shaog_onmicrosoft_com/IQB--pdvJiB-S4RSreBZiraDAZeAJU1fd6VyrLp2em5fp28",
+            "source": "OneDrive"
+        }],
+        "arch": "AMD64",
+        "md5": "fa36a13fb9aeff556968e547c5fa9d9d",
+        "sha256": "58a7dd79a7bf9787519a5374ebe35e240bfc42f7997c4078ace82a2be6721401"
+    }]
+}
