@@ -27,8 +27,12 @@
         "name": "Germanium (25H2 EKB)"
     },
     "updateId": [{
-        "arch": "AMD64",
+        "arch": "AMD64 (1)",
         "id": "bb653e4f-2f06-4aa6-9994-d5c692e24009"
+    },
+    {
+        "arch": "AMD64 (2)",
+        "id": "5d9f23f0-c04e-4235-8989-506c44112573"
     },
     {
         "arch": "ARM64",
