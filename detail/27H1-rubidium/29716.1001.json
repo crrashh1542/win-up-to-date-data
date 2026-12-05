@@ -1,0 +1,52 @@
+{
+    "build": {
+        "number": "29716.1001",
+        "branch": "rs_prerelease",
+        "compileTime": "2026-11-18 17:02",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "Experimental",
+        "time": "2026-12-04 18:00",
+        "url": "https://learn.microsoft.com/windows-insider/release-notes/experimental-future-platforms/preview-build-29716-1001",
+        "announcePlace": "Microsoft Learn"
+    },
+    "nav": {
+        "previous": {
+            "category": "27H1-rubidium",
+            "build": "29712.1013"
+        }
+    },
+    "belongsTo": {
+        "path": "27H1-rubidium",
+        "name": "Rubidium"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "106c99a8-5620-4b79-b626-1d9aec13da46"
+    },
+    {
+        "arch": "ARM64",
+        "id": "a5adbf5d-2aee-442d-900c-4eff46a2407f"
+    }],
+    "download": [{
+        "name": "29716.1001.261118-1702.rs_prerelease_CLIENTMULTI_X64FRE_zh-cn.iso",
+        "size": "4.91 GB",
+        "link": [{
+            "url": "https://yun.139.com/shareweb/#/w/i/2zwSdsW8Z2Q3n",
+            "source": "移动云盘"
+        },
+        {
+            "url": "https://fsb.api.crrashh.com/u/010000e8266",
+            "source": "豆包云盘"
+        },
+        {
+            "url": "https://shaog-my.sharepoint.com/:u:/g/personal/crrashh_shaog_onmicrosoft_com/IQB1E8JZ3XkfT7r5Gv1bno8WAUjzu3eWQv06DemBbM5rwUE",
+            "source": "OneDrive"
+        }],
+        "arch": "AMD64",
+        "md5": "2cb4b052442c890abe712a3927cf2e78",
+        "sha256": "70a406a5cbe6561e1c1f0bbff2e2d2df5362879ea28f28b30f6a0393038c74e9"
+    }]
+}

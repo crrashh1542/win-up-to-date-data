@@ -7,12 +7,12 @@
             {
                 "channel": "Exp Next",
                 "color": "amber",
-                "version": "29712.1013",
+                "version": "29716.1001",
                 "branch": "rs_prerelease_flt",
                 "codename": "Rubidium",
                 "category": "27H1-rubidium",
                 "semester": "27H1",
-                "date": "2026-11-20"
+                "date": "2026-12-04"
             },
             {
                 "channel": "Exp 26H1",
