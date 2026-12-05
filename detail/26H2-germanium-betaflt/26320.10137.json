@@ -1,0 +1,38 @@
+{
+    "build": {
+        "number": "26320.10137",
+        "branch": "ge_release_svc_betaflt_prod1",
+        "compileTime": "2026-11-20 11:44",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "Beta",
+        "time": "2026-12-04 18:00",
+        "url": "https://learn.microsoft.com/windows-insider/release-notes/beta/preview-build-26320-10137",
+        "announcePlace": "Microsoft Learn"
+    },
+    "nav": {
+        "previous": {
+            "category": "26H2-germanium-betaflt",
+            "build": "26320.10022"
+        },
+        "next": {
+            "category": "26H2-germanium-prerel",
+            "build": "26100.2"
+        }
+    },
+    "belongsTo": {
+        "path": "26H2-germanium",
+        "name": "Germanium (26H2 EKB)"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "1d105b27-d647-4405-8feb-29ec5acd7f0d"
+    },
+    {
+        "arch": "ARM64",
+        "id": "1465fb16-3004-4cd8-8421-262019088548"
+    }],
+    "download": []
+}
