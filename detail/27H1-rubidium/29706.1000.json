@@ -3,7 +3,7 @@
         "number": "29706.1000",
         "branch": "rs_prerelease",
         "compileTime": "2026-11-04 15:40",
-        "arch": ["AMD64", "ARM64"],
+        "arch": ["AMD64"],
         "counterpart": "Server"
     },
     "release": {

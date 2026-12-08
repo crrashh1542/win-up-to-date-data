@@ -19,7 +19,7 @@
         },
         "next": {
             "category": "27H1-rubidium",
-            "build": "29716.1013"
+            "build": "29716.1001-server"
         }
     },
     "belongsTo": {

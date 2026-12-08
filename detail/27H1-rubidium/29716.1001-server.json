@@ -1,0 +1,52 @@
+{
+    "build": {
+        "number": "29716.1001",
+        "branch": "rs_flight",
+        "compileTime": "2026-11-18 16:51",
+        "arch": ["AMD64"],
+        "counterpart": "Server"
+    },
+    "release": {
+        "channel": "Canary",
+        "time": "2026-12-07 18:00",
+        "url": "https://techcommunity.microsoft.com/discussions/WindowsServerInsiders/announcing-windows-server-2028vnext-preview-build-29716/4580034",
+        "announcePlace": "Microsoft Learn"
+    },
+    "nav": {
+        "previous": {
+            "category": "27H1-rubidium",
+            "build": "29716.1001"
+        },
+        "next": {
+            "category": "27H1-rubidium",
+            "build": "29716.1013"
+        }
+    },
+    "belongsTo": {
+        "path": "27H1-rubidium",
+        "name": "Rubidium"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "17f3e0fa-30a3-4e85-956c-f04904b3aa55"
+    }],
+    "download": [{
+        "name": "29716.1001.261118-1651.rs_flight_SERVER_X64FRE_zh-cn.iso",
+        "size": "4.98 GB",
+        "link": [{
+            "url": "https://yun.139.com/shareweb/#/w/i/2zwSgj8FLFpbo",
+            "source": "移动云盘"
+        },
+        {
+            "url": "https://fsb.api.crrashh.com/u/0100007414f",
+            "source": "豆包云盘"
+        },
+        {
+            "url": "https://shaog-my.sharepoint.com/:u:/g/personal/crrashh_shaog_onmicrosoft_com/IQAaaeuCDIGeQZ2wWWLfrGWHAX-EvKlEquy2z8qXuP-coqQ",
+            "source": "OneDrive"
+        }],
+        "arch": "AMD64",
+        "md5": "39ccea8abfd2b071694045523ee06291",
+        "sha256": "2ff99929686e4e2fc33efbd3a90757301388b5c4964dfbde659c2c58871f1b41"
+    }]
+}

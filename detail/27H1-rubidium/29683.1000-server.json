@@ -3,7 +3,7 @@
         "number": "29683.1000",
         "branch": "rs_flight",
         "compileTime": "2026-09-30 14:07",
-        "arch": ["AMD64", "ARM64"],
+        "arch": ["AMD64"],
         "counterpart": "Server"
     },
     "release": {
