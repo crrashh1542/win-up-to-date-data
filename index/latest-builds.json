@@ -37,12 +37,12 @@
             {
                 "channel": "发布预览",
                 "color": "purple",
-                "version": "28000.3620",
-                "branch": "br_release_svc_prod3",
+                "version": "28000.3779",
+                "branch": "br_release_svc_prod1",
                 "codename": "Bromine",
                 "category": "26H1-bromine",
                 "semester": "26H1",
-                "date": "2026-11-19"
+                "date": "2026-12-08"
             },
             {
                 "channel": "Experimental",
