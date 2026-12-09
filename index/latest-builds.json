@@ -67,22 +67,22 @@
             {
                 "channel": "发布预览",
                 "color": "purple",
-                "version": "26300.10075",
-                "branch": "26h2_ge_release_svc_prod3",
+                "version": "26300.10248",
+                "branch": "26h2_ge_release_svc_prod1",
                 "codename": "Germanium",
                 "category": "26H2-germanium",
                 "semester": "26H2",
-                "date": "2026-11-19"
+                "date": "2026-12-08"
             },
             {
                 "channel": "发布预览",
                 "color": "purple",
-                "version": "26200.10075",
-                "branch": "25h2_ge_release_svc_prod3",
+                "version": "26200.10248",
+                "branch": "25h2_ge_release_svc_prod1",
                 "codename": "Germanium",
                 "category": "25H2-germanium",
                 "semester": "25H2",
-                "date": "2026-11-19"
+                "date": "2026-12-08"
             }
         ]
     },
@@ -94,12 +94,12 @@
             {
                 "channel": "26H2",
                 "color": "blue",
-                "version": "26300.10075",
-                "branch": "26h2_ge_release_svc_prod3",
+                "version": "26300.10248",
+                "branch": "26h2_ge_release_svc_prod1",
                 "codename": "Germanium",
                 "category": "26H2-germanium",
                 "semester": "26H2",
-                "date": "2026-11-19"
+                "date": "2026-12-08"
             },
             {
                 "channel": "26H2 (CloudPC OS)",
@@ -114,22 +114,22 @@
             {
                 "channel": "26H1",
                 "color": "blue",
-                "version": "28000.3620",
-                "branch": "br_release_svc_prod3",
+                "version": "28000.3779",
+                "branch": "br_release_svc_prod1",
                 "codename": "Bromine",
                 "category": "26H1-bromine",
                 "semester": "26H1",
-                "date": "2026-11-19"
+                "date": "2026-12-08"
             },
             {
                 "channel": "25H2",
                 "color": "blue",
-                "version": "26200.10075",
+                "version": "26200.10248",
                 "branch": "25h2_ge_release_svc_prod1",
                 "codename": "Germanium",
                 "category": "25H2-germanium",
                 "semester": "25H2",
-                "date": "2026-11-19"
+                "date": "2026-12-08"
             },
             {
                 "channel": "25H2 (CloudPC OS)",
@@ -144,12 +144,12 @@
             {
                 "channel": "24H2",
                 "color": "blue",
-                "version": "26100.9974",
+                "version": "26100.10248",
                 "branch": "ge_release_svc_prod1",
                 "codename": "Germanium",
                 "category": "24H2-germanium",
                 "semester": "24H2",
-                "date": "2026-11-10"
+                "date": "2026-12-08"
             },
             {
                 "channel": "23H2",

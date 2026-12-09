@@ -1,0 +1,48 @@
+{
+    "build": {
+        "number": "26100.10248",
+        "branch": "ge_release_svc_prod1",
+        "compileTime": "2026-12-04 20:09",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "General",
+        "time": "2026-12-08 18:00",
+        "url": "https://support.microsoft.com/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
+        "announcePlace": "Microsoft Support"
+    },
+    "nav": {
+        "previous": {
+            "category": "24H2-germanium",
+            "build": "26100.9974"
+        },
+        "next": {
+            "category": "24H2-germanium-betaflt",
+            "build": "26120.461"
+        }
+    },
+    "belongsTo": {
+        "path": "24H2-germanium",
+        "name": "Germanium"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "489a750b-7652-4317-8ce4-fdbc970d3adf"
+    },
+    {
+        "arch": "ARM64",
+        "id": "3a589a6a-24e1-4aea-91a4-0e73489b71e9"
+    }],
+    "download": [{
+        "name": "Windows11.0-KB5135566-x64.msu",
+        "size": "4.49 GB",
+        "link": [{
+            "url": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/bc04a60a-d5af-48ed-92e6-6b6192fa7869/public/windows11.0-kb5135566-x64_3252a3d27b5f97cc344b68f79473bc2e82cac65d.msu",
+            "source": "Microsoft 官方"
+        }],
+        "arch": "AMD64",
+        "md5": "14f8e89ced540446d854915afa45f909",
+        "sha256": "8966a4ea203519c0e082dc1193580b723ec86e21bd72009ac9781e8014ae798b"
+    }]
+}
