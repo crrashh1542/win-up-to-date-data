@@ -569,7 +569,7 @@
                         "name": "default",
                         "semester": "27H1",
                         "category": "27H1-rubidium",
-                        "latestBuild": "29651.1000",
+                        "latestBuild": "29716.1001",
                         "continued": true,
                         "tag": [
                             {
@@ -588,7 +588,7 @@
                         "name": "default",
                         "semester": "24H2",
                         "category": "24H2-germanium-server",
-                        "latestBuild": "26100.33822",
+                        "latestBuild": "26100.34029",
                         "continued": true,
                         "tag": [
                             {

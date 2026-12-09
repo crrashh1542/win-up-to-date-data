@@ -1,0 +1,45 @@
+{
+    "build": {
+        "number": "26100.34029",
+        "branch": "lt_release_svc_prod1",
+        "compileTime": "2026-12-04 20:04",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Server"
+    },
+    "release": {
+        "channel": "General",
+        "time": "2026-12-08 18:00",
+        "url": "https://support.microsoft.com/servicing/os/windows-server/2026/12/kb5134635-windows-server-2025-security-update",
+        "announcePlace": "Microsoft Support"
+    },
+    "nav": {
+        "previous": {
+            "category": "24H2-germanium-server",
+            "build": "26100.33822"
+        },
+        "next": {
+            "category": "24H2-germanium-upstream",
+            "build": "26200.5001"
+        }
+    },
+    "belongsTo": {
+        "path": "24H2-germanium-server",
+        "name": "Germanium (Server)"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "d31d956f-779c-4be6-835a-d5833f12d7b0"
+    }],
+    "download": [{
+        "name": "Windows11.0-KB5134635-x64.msu",
+        "size": "1.93 GB",
+        "link": [
+        {
+            "url": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/f321f7a8-2097-4fbd-8270-d2160a7f4f31/public/windows11.0-kb5134635-x64_39198a99115deedebc29b7aa44bd3746df594696.msu",
+            "source": "Microsoft 官方"
+        }],
+        "arch": "AMD64",
+        "md5": "560d7d66540ccda193e54ca2606ffd67",
+        "sha256": "57c0c086a4be09a8fbf9311b8d077f665dc5653926a0f718e57badd649244815"
+    }]
+}
