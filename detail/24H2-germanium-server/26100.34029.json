@@ -3,7 +3,7 @@
         "number": "26100.34029",
         "branch": "lt_release_svc_prod1",
         "compileTime": "2026-12-04 20:04",
-        "arch": ["AMD64", "ARM64"],
+        "arch": ["AMD64"],
         "counterpart": "Server"
     },
     "release": {
@@ -18,8 +18,8 @@
             "build": "26100.33822"
         },
         "next": {
-            "category": "24H2-germanium-upstream",
-            "build": "26200.5001"
+            "category": "24H2-germanium-server",
+            "build": "26100.34034"
         }
     },
     "belongsTo": {
