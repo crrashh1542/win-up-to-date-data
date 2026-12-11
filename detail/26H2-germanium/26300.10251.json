@@ -1,0 +1,48 @@
+{
+    "build": {
+        "number": "26300.10251",
+        "branch": "26h2_ge_release_svc_im",
+        "compileTime": "2026-12-08 22:19",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "General",
+        "time": "2026-12-10 18:00",
+        "url": "https://support.microsoft.com/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update",
+        "announcePlace": "Microsoft Support"
+    },
+    "nav": {
+        "previous": {
+            "category": "26H2-germanium",
+            "build": "26300.10248"
+        },
+        "next": {
+            "category": "26H2-germanium-betaflt",
+            "build": "26320.9876"
+        }
+    },
+    "belongsTo": {
+        "path": "26H2-germanium",
+        "name": "Germanium (26H2 EKB)"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "810a97df-5b81-4ff0-8835-3b70cb44e971"
+    },
+    {
+        "arch": "ARM64",
+        "id": "b4a2160b-3e59-4cf3-9338-593baa0aef91"
+    }],
+    "download": [{
+        "name": "Windows11.0-KB5143579-x64.msu",
+        "size": "4.47 GB",
+        "link": [{
+            "url": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/33d79952-6bc7-40f8-b182-f3559b9f3718/public/windows11.0-kb5143579-x64_16114f4c9d6d0654c57d06cad1034f866d0f7c0a.msu",
+            "source": "Microsoft 官方"
+        }],
+        "arch": "AMD64",
+        "md5": "43e0450af7424f1ae5c2f7e2dc236274",
+        "sha256": "12637b67905a4d601a280f931a21d959228a4666ad6753beeecab12f93ffc524"
+    }]
+}
