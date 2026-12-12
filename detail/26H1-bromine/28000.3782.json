@@ -1,0 +1,48 @@
+{
+    "build": {
+        "number": "28000.3782",
+        "branch": "br_release_svc_im",
+        "compileTime": "2026-12-08 22:15",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "General",
+        "time": "2026-12-10 18:00",
+        "url": "https://support.microsoft.com/servicing/os/windows-11/2026/12/kb5143578-windows-11-26h1-security-update",
+        "announcePlace": "Microsoft Support"
+    },
+    "nav": {
+        "previous": {
+            "category": "26H1-bromine",
+            "build": "28000.3779"
+        },
+        "next": {
+            "category": "26H1-bromine-betaflt",
+            "build": "28000.4"
+        }
+    },
+    "belongsTo": {
+        "path": "26H1-bromine",
+        "name": "Bromine"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "8a36e986-6dcb-4d9d-8567-f8e363037a03"
+    },
+    {
+        "arch": "ARM64",
+        "id": "00c166b7-081a-4112-a0c9-310ae684cfd1"
+    }],
+    "download": [{
+        "name": "Windows11.0-KB5135564-x64.msu",
+        "size": "4.51 GB",
+        "link": [{
+            "url": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/e1d1812f-0cbc-4397-828d-97bd5c00ea93/public/windows11.0-kb5143578-x64_c368d50fa3c48896fb2f81c44af8537b8d271f5c.msu",
+            "source": "Microsoft 官方"
+        }],
+        "arch": "AMD64",
+        "md5": "f31f102e3498b1829d1779f6781a7e8f",
+        "sha256": "b1f92870f42c6bc0f023c0dc2c08559815e317b4521e3bc168b5485bbf7c95f2"
+    }]
+}
