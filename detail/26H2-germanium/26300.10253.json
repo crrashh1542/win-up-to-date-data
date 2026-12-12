@@ -1,0 +1,56 @@
+{
+    "build": {
+        "number": "26300.10253",
+        "branch": "26h2_ge_release_svc_im",
+        "compileTime": "2026-12-10 02:20",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "General",
+        "time": "2026-12-11 18:00",
+        "url": "https://support.microsoft.com/servicing/os/windows-11/2026/12/kb5143899-windows-11-24h2-25h2-26h2-update",
+        "announcePlace": "Microsoft Support"
+    },
+    "nav": {
+        "previous": {
+            "category": "26H2-germanium",
+            "build": "26300.10251"
+        },
+        "next": {
+            "category": "26H2-germanium-betaflt",
+            "build": "26320.9876"
+        }
+    },
+    "belongsTo": {
+        "path": "26H2-germanium",
+        "name": "Germanium (26H2 EKB)"
+    },
+    "updateId": [{
+        "arch": "AMD64 (1)",
+        "id": "bab760b5-2105-4bd9-ab02-ea89b4f03f2e"
+    },
+    {
+        "arch": "AMD64 (2)",
+        "id": "a6bcbeb7-f8b5-434c-a241-e582334d25fe"
+    },
+    {
+        "arch": "ARM64 (1)",
+        "id": "bb9dc8a9-ea4f-486f-b3ca-441e4a045ec3"
+    },
+    {
+        "arch": "ARM64 (2)",
+        "id": "045a3d73-ce15-4bed-81b5-542d2acb9189"
+    }],
+    "download": [{
+        "name": "Windows11.0-KB5143899-x64.msu",
+        "size": "4.44 GB",
+        "link": [{
+            "url": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/da67900d-d3c9-4a66-8b3d-bc279dfed2ac/public/windows11.0-kb5143899-x64_d866c29a70d6675bcaee067dc5e21d20e05c889e.msu",
+            "source": "Microsoft 官方"
+        }],
+        "arch": "AMD64",
+        "md5": "5501c6295c8e5a3bd7cc77311b0ff665",
+        "sha256": "9e2ea74f98ff9c26788d9cf313f7f1666ebaa59b3410b0baf5f7bfa2031b12ff"
+    }]
+}

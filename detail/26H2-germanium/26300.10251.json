@@ -18,8 +18,8 @@
             "build": "26300.10248"
         },
         "next": {
-            "category": "26H2-germanium-betaflt",
-            "build": "26320.9876"
+            "category": "26H2-germanium",
+            "build": "26300.10253"
         }
     },
     "belongsTo": {

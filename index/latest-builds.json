@@ -67,22 +67,22 @@
             {
                 "channel": "发布预览",
                 "color": "purple",
-                "version": "26300.10251",
+                "version": "26300.10253",
                 "branch": "26h2_ge_release_svc_im",
                 "codename": "Germanium",
                 "category": "26H2-germanium",
                 "semester": "26H2",
-                "date": "2026-12-10"
+                "date": "2026-12-11"
             },
             {
                 "channel": "发布预览",
                 "color": "purple",
-                "version": "26200.10251",
+                "version": "26200.10253",
                 "branch": "25h2_ge_release_svc_im",
                 "codename": "Germanium",
                 "category": "25H2-germanium",
                 "semester": "25H2",
-                "date": "2026-12-10"
+                "date": "2026-12-11"
             }
         ]
     },
@@ -94,12 +94,12 @@
             {
                 "channel": "26H2",
                 "color": "blue",
-                "version": "26300.10251",
+                "version": "26300.10253",
                 "branch": "26h2_ge_release_svc_im",
                 "codename": "Germanium",
                 "category": "26H2-germanium",
                 "semester": "26H2",
-                "date": "2026-12-10"
+                "date": "2026-12-11"
             },
             {
                 "channel": "26H2 (CloudPC OS)",
@@ -114,32 +114,32 @@
             {
                 "channel": "26H1",
                 "color": "blue",
-                "version": "28000.3779",
-                "branch": "br_release_svc_prod1",
+                "version": "28000.3784",
+                "branch": "br_release_svc_im",
                 "codename": "Bromine",
                 "category": "26H1-bromine",
                 "semester": "26H1",
-                "date": "2026-12-08"
+                "date": "2026-12-11"
             },
             {
                 "channel": "25H2",
                 "color": "blue",
-                "version": "26200.10251",
+                "version": "26200.10253",
                 "branch": "25h2_ge_release_svc_im",
                 "codename": "Germanium",
                 "category": "25H2-germanium",
                 "semester": "25H2",
-                "date": "2026-12-10"
+                "date": "2026-12-11"
             },
             {
                 "channel": "24H2",
                 "color": "blue",
-                "version": "26100.10251",
+                "version": "26100.10253",
                 "branch": "ge_release_svc_im",
                 "codename": "Germanium",
                 "category": "24H2-germanium",
                 "semester": "24H2",
-                "date": "2026-12-10"
+                "date": "2026-12-11"
             },
             {
                 "channel": "23H2",
