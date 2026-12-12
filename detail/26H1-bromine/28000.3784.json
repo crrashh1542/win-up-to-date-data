@@ -1,0 +1,56 @@
+{
+    "build": {
+        "number": "28000.3784",
+        "branch": "br_release_svc_im",
+        "compileTime": "2026-12-10 02:22",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "General",
+        "time": "2026-12-11 18:00",
+        "url": "https://support.microsoft.com/servicing/os/windows-11/2026/12/kb5143901-windows-11-26h1-update",
+        "announcePlace": "Microsoft Support"
+    },
+    "nav": {
+        "previous": {
+            "category": "26H1-bromine",
+            "build": "28000.3782"
+        },
+        "next": {
+            "category": "26H1-bromine-betaflt",
+            "build": "28000.4"
+        }
+    },
+    "belongsTo": {
+        "path": "26H1-bromine",
+        "name": "Bromine"
+    },
+    "updateId": [{
+        "arch": "AMD64 (1)",
+        "id": "0fcd94fe-c49d-491e-973c-15c50760d735"
+    },
+    {
+        "arch": "AMD64 (2)",
+        "id": "e202ab53-5cce-46bc-aa84-07c033f77e04"
+    },
+    {
+        "arch": "ARM64 (1)",
+        "id": "8b3a8ddc-9f02-4af5-ba9d-92ff21532727"
+    },
+    {
+        "arch": "ARM64 (2)",
+        "id": "d6c32b9f-b31d-4135-82b1-cf41c87154d8"
+    }],
+    "download": [{
+        "name": "Windows11.0-KB5135564-x64.msu",
+        "size": "4.51 GB",
+        "link": [{
+            "url": "https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/105d376d-a93a-446f-b0bd-16957959d72d/public/windows11.0-kb5143901-x64_946187b81f51a4fc779565840e388f6801b8184c.msu",
+            "source": "Microsoft 官方"
+        }],
+        "arch": "AMD64",
+        "md5": "abec5b2e8024883936b88684c111f3c4",
+        "sha256": "a23cfedf6b4341195a93d57375003de79259a7efb8559975c341518a166ac34e"
+    }]
+}
