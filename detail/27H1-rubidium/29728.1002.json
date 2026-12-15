@@ -1,0 +1,56 @@
+{
+    "build": {
+        "number": "29718.1002",
+        "branch": "rs_prerelease",
+        "compileTime": "2026-12-10 15:17",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "Experimental",
+        "time": "2026-12-14 18:00",
+        "url": "https://learn.microsoft.com/windows-insider/release-notes/experimental-future-platforms/preview-build-29728-1002",
+        "announcePlace": "Microsoft Learn"
+    },
+    "nav": {
+        "previous": {
+            "category": "27H1-rubidium",
+            "build": "29716.1013"
+        }
+    },
+    "belongsTo": {
+        "path": "27H1-rubidium",
+        "name": "Rubidium"
+    },
+    "updateId": [{
+        "arch": "AMD64 (1)",
+        "id": "42a1a4a4-a2f4-4f6d-9a54-487eb243b641"
+    },
+    {
+        "arch": "AMD64 (2)",
+        "id": "6853776c-8167-4c70-ac0f-fabcd1bdadba"
+    },
+    {
+        "arch": "ARM64",
+        "id": "030f4a6b-c88b-44f2-bc49-b20f6c77314e"
+    }],
+    "download": [{
+        "name": "29728.1002.261210-1517.rs_prerelease_CLIENTMULTI_X64FRE_zh-cn.iso",
+        "size": "4.91 GB",
+        "link": [{
+            "url": "https://yun.139.com/shareweb/#/w/i/2zwSpsKtNQTwe",
+            "source": "移动云盘"
+        },
+        {
+            "url": "https://fsb.api.crrashh.com/u/0100008a5ff",
+            "source": "豆包云盘"
+        },
+        {
+            "url": "https://shaog-my.sharepoint.com/:u:/r/personal/crrashh_shaog_onmicrosoft_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fcrrashh%5Fshaog%5Fonmicrosoft%5Fcom%2FDocuments%2F%5B27H1%5D%20Rubidium%2F29728%2E1002%2E261210%2D1517%2Ers%5Fprerelease%5FCLIENTMULTI%5FX64FRE%5Fzh%2Dcn%2Eiso&parent=%2Fpersonal%2Fcrrashh%5Fshaog%5Fonmicrosoft%5Fcom%2FDocuments%2F%5B27H1%5D%20Rubidium&share=cQqKelVVAEByRbCmRpF7mIpcEgUD3Z7%2DOh0RlnDXueCuFGgvQQ",
+            "source": "OneDrive"
+        }],
+        "arch": "AMD64",
+        "md5": "202deeeda37f80dadd627dccb30dff9f",
+        "sha256": "ba7c8cbf655b3de1847ee3cbf6d37262fdf9842c96ab7f69e22ad587a7c77ca4"
+    }]
+}
