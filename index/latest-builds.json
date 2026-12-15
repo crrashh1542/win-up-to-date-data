@@ -47,12 +47,12 @@
             {
                 "channel": "Experimental",
                 "color": "orange",
-                "version": "26340.10147",
-                "branch": "ge_prerelease_im",
+                "version": "26340.10280",
+                "branch": "ge_prerelease_im_prev",
                 "codename": "Germanium",
                 "category": "26H2-germanium-prerel",
                 "semester": "26H2",
-                "date": "2026-12-04"
+                "date": "2026-12-16"
             },
             {
                 "channel": "Beta",
