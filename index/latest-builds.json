@@ -27,12 +27,12 @@
             {
                 "channel": "Beta 26H1",
                 "color": "green",
-                "version": "28020.3711",
-                "branch": "br_release_svc_betaflt_prod1",
+                "version": "28020.3805",
+                "branch": "br_release_svc_betaflt_im",
                 "codename": "Bromine",
                 "category": "26H1-bromine-betaflt",
                 "semester": "26H1",
-                "date": "2026-12-04"
+                "date": "2026-12-14"
             },
             {
                 "channel": "发布预览",

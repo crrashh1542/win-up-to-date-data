@@ -1,0 +1,38 @@
+{
+    "build": {
+        "number": "28020.3805",
+        "branch": "br_release_svc_betaflt_im",
+        "compileTime": "2026-12-10 13:14",
+        "arch": ["AMD64", "ARM64"],
+        "counterpart": "Client"
+    },
+    "release": {
+        "channel": "Beta",
+        "time": "2026-12-14 18:00",
+        "url": "https://learn.microsoft.com/windows-insider/release-notes/beta-26h1/preview-build-28020-3804",
+        "announcePlace": "Microsoft Learn"
+    },
+    "nav": {
+        "previous": {
+            "category": "26H1-bromine-betaflt",
+            "build": "28020.3562"
+        },
+        "next": {
+            "category": "26H1-bromine-prerel",
+            "build": "28120.2242"
+        }
+    },
+    "belongsTo": {
+        "path": "26H1-bromine-betaflt",
+        "name": "Bromine (Betaflt)"
+    },
+    "updateId": [{
+        "arch": "AMD64",
+        "id": "b4f18b97-d8bf-4fa8-8c3a-61ba03d4929c"
+    },
+    {
+        "arch": "ARM64",
+        "id": "0013ec27-ff80-4d8c-9c7b-c9ece67a49c0"
+    }],
+    "download": []
+}
