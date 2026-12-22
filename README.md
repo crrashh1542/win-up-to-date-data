@@ -33,14 +33,6 @@ node wu ui
 
 CLI 等价流程与全部命令见 [WU.md](./WU.md)。
 
-## 部署
-
-```bash
-node wu deploy        # 打包 data-r<提交数>-<hash>-<日期>.zip 并上传，成功后清理本地 zip
-```
-
-服务端校验令牌后解压到其数据目录并整体替换。数据目录默认为 `server/data`，可用 `WUTD_DATA_DIR` 指向任意位置的数据仓库 checkout。
-
 ## commit 约定
 
 | 前缀 | 场景 |

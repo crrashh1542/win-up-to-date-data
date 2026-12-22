@@ -1,0 +1,100 @@
+name: Build site and deploy
+
+on:
+  push:
+    branches: [data]
+    paths-ignore:
+      - '**.md'
+      - '_drafts/**'
+      - '_instructions/**'
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: EdgeOne Pages 部署环境
+        type: choice
+        options: [preview, production]
+        default: preview
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wutd-pages-deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: Build & Deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout data repository
+        uses: actions/checkout@v7
+        with:
+          path: data
+          fetch-depth: 0
+
+      - name: Checkout site repository
+        uses: actions/checkout@v7
+        with:
+          repository: crrashh1542/win-up-to-date
+          ref: ${{ vars.SITE_REF || 'wu/main' }}
+          path: app
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 11
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: app/pnpm-lock.yaml
+
+      - name: Install dependencies
+        working-directory: app
+        run: pnpm install --frozen-lockfile
+
+      - name: Type check and lint
+        working-directory: app
+        run: |
+          pnpm type-check
+          pnpm lint
+
+      - name: Build SSG site
+        working-directory: app
+        env:
+          WUTD_DATA_DIR: ${{ github.workspace }}/data
+        run: pnpm build --ci
+
+      - name: Validate EdgeOne configuration
+        working-directory: app
+        env:
+          EDGEONE_API_TOKEN: ${{ secrets.EDGEONE_API_TOKEN }}
+          EDGEONE_PROJECT_NAME: ${{ vars.EDGEONE_PROJECT_NAME }}
+          DEPLOY_ENV: ${{ inputs.environment || vars.EDGEONE_ENV || 'production' }}
+        run: |
+          test -n "$EDGEONE_API_TOKEN" || { echo "::error::缺少 Repository Secret：EDGEONE_API_TOKEN"; exit 1; }
+          test -n "$EDGEONE_PROJECT_NAME" || { echo "::error::缺少 Repository Variable：EDGEONE_PROJECT_NAME"; exit 1; }
+          echo "部署目标：$EDGEONE_PROJECT_NAME（环境：$DEPLOY_ENV）"
+
+      - name: Deploy to EdgeOne Pages
+        working-directory: app
+        env:
+          EDGEONE_API_TOKEN: ${{ secrets.EDGEONE_API_TOKEN }}
+          EDGEONE_PROJECT_NAME: ${{ vars.EDGEONE_PROJECT_NAME }}
+          EDGEONE_PAGES_API_REGION: chinese-mainland
+          DEPLOY_ENV: ${{ inputs.environment || vars.EDGEONE_ENV || 'production' }}
+        run: |
+          # EdgeOne Pages 配置不参与构建，部署前放入上传目录
+          cp edgeone.json dist/edgeone.json
+          npx --yes edgeone makers deploy ./dist \
+            -n "$EDGEONE_PROJECT_NAME" \
+            -t "$EDGEONE_API_TOKEN" \
+            -e "$DEPLOY_ENV" \
+            -a "$EDGEONE_PAGES_API_REGION" \
+            --skip-ai-gateway-sync \
+            --json
